@@ -1,0 +1,203 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    min-height:100vh;
+}
+
+/* Navbar */
+
+nav{
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+.desktop-menu{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+.desktop-menu a{
+    text-decoration:none;
+    color:black;
+}
+
+.username{
+    border:none;
+    padding:10px 20px;
+    background:#dff7ff;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* Hamburger */
+
+.hamburger-container{
+    display:none;
+    position:relative;
+}
+
+.hamburger{
+    border:none;
+    background:none;
+    font-size:30px;
+    cursor:pointer;
+}
+
+.mobile-menu{
+    display:none;
+    position:absolute;
+    right:0;
+    top:50px;
+    width:200px;
+    background:black;
+    padding:20px;
+}
+
+.mobile-menu a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:10px 0;
+}
+
+/* Focus Method */
+
+.hamburger:focus + .mobile-menu{
+    display:block;
+}
+
+/* Hero Section */
+
+.hero{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    min-height:80vh;
+    padding:30px;
+}
+
+.left{
+    width:45%;
+}
+
+.left h1{
+    font-size:45px;
+    line-height:1.3;
+}
+
+.left span{
+    color:#00aaff;
+}
+
+.left p{
+    margin:20px 0;
+    color:gray;
+    line-height:1.6;
+}
+
+.right{
+    width:45%;
+    text-align:center;
+}
+
+.right img{
+    width:70%;
+}
+
+/* Button */
+
+.book-btn{
+    padding:15px 30px;
+    border:none;
+    border-radius:10px;
+    background:#00aaff;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+
+    transition:0.4s;
+}
+
+/* TASK 9 EFFECT */
+
+.book-btn:hover{
+
+    transform:scale(1.15) rotate(-5deg);
+
+    box-shadow:0 8px 15px rgba(0,0,0,0.3);
+}
+
+/* Tablet */
+
+@media(max-width:768px){
+
+    .desktop-menu{
+        display:none;
+    }
+
+    .hamburger-container{
+        display:block;
+    }
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .left,
+    .right{
+        width:100%;
+    }
+
+    .left h1{
+        font-size:30px;
+    }
+
+    .right img{
+        width:60%;
+        margin-top:20px;
+    }
+}
+
+/* Mobile */
+
+@media(max-width:480px){
+
+    nav{
+        padding:15px;
+    }
+
+    .logo{
+        font-size:20px;
+    }
+
+    .username{
+        padding:8px 15px;
+        font-size:12px;
+    }
+
+    .left h1{
+        font-size:26px;
+    }
+
+    .book-btn{
+        width:100%;
+    }
+
+    .right img{
+        width:80%;
+    }
+}
